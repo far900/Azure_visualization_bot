@@ -1,0 +1,25 @@
+.env
+/da-env
+/logs
+.env_example
+/myenv
+/notebooks/.ipynb_checkpoints
+/venv
+/my-env
+/notebook
+/frontend
+/node_modules
+/__pycache__
+*.pyc
+*.pyo
+*.pyd
+visualization_dashboard.html
+*.html
+/test_backend_response.py
+
+# React test app
+/react-test-app
+
+# Documentation files
+NEXT_STEPS.md
+FRONTEND_INTEGRATION_GUIDE.md

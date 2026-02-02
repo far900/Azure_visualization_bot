@@ -1,0 +1,21 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "AzureWebJobsFeatureFlags": "EnableWorkerIndexing",
+    "FUNCTIONS_EXTENSION_VERSION": "~4",
+    "AZURE_OPENAI_API_KEY": "Facae2PEh1ViaG8uJZptPSOLXu7SEwk3WWCbFab1q5GwlIfoRxMFJQQJ99BJACHYHv6XJ3w3AAAAACOGu2Co",
+    "AZURE_OPENAI_ENDPOINT": "https://internal-tools-ai-resource.cognitiveservices.azure.com/",
+    "AZURE_OPENAI_DEPLOYMENT_NAME": "gpt-4o-mini",
+    "OPENAI_API_VERSION": "2025-01-01-preview",
+    "AZURE_FABRIC_SERVER": "ntaritoqwt3ejnib4etohkjpia-r3vhevibwzceta5khzltglgrbu.datawarehouse.fabric.microsoft.com",
+    "AZURE_FABRIC_DATABASE": "rptPlanPurchasePDS",
+    "AZURE_FABRIC_DRIVER": "ODBC Driver 17 for SQL Server",
+    "LIVE_ENDPOINT": "https://eastus2.livediagnostics.monitor.azure.com/",
+    "INGESTION_ENDPOINT": "https://eastus2-3.in.applicationinsights.azure.com/;LiveEndpoint=https://eastus2.livediagnostics.monitor.azure.com/;ApplicationId=0a9b0b33-d215-4b6b-9627-c7e8cd9bea41",
+    "INSTRUMENTATION_KEY": "83bb6578-5053-4c67-ba29-b456b9a1bd43",
+    "AZURE_MONITOR_CONNECTION_STRING": "InstrumentationKey=83bb6578-5053-4c67-ba29-b456b9a1bd43;IngestionEndpoint=https://eastus2-3.in.applicationinsights.azure.com/;LiveEndpoint=https://eastus2.livediagnostics.monitor.azure.com/;ApplicationId=0a9b0b33-d215-4b6b-9627-c7e8cd9bea41"
+
+  }
+}
